@@ -334,3 +334,22 @@ main:focus{outline:none}
 .ci h3 a{text-decoration:none}
 .ci h3 a:hover{text-decoration:underline;text-underline-offset:4px}
 @media (max-width:900px){.consult.teach{grid-template-columns:1fr}}
+.ph{font-size:clamp(32px,4.2vw,46px);line-height:1.05}
+a.ci{display:flex;flex-direction:column;text-decoration:none;color:inherit;transition:transform .15s ease}
+a.ci:hover{transform:translateY(-2px)}
+a.ci .xgo{margin-top:auto;padding-top:16px;font-size:14px;font-weight:500}
+.pub[hidden]{display:none}
+#notfound{padding:120px 0}
+.card .seepapers{display:inline-block;margin:14px 0 4px;font-size:14px;font-weight:500;text-underline-offset:4px}
+section{scroll-margin-top:84px}
+.hl .ci h3{font-size:19px}
+.hl .ci h3 a{text-decoration:none}
+.hl .ci .lead-by{color:var(--ink,#0b0b0b);font-size:14px;font-weight:500;margin:0 0 8px}
+.hl .ci .plinks{display:flex;margin-top:14px;flex-wrap:wrap;gap:6px 14px;white-space:normal}
+.hl .ci .plinks a{font-size:14px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;border-top:1px solid var(--line,#e4e4e4);border-bottom:1px solid var(--line,#e4e4e4);padding:28px 0;margin:8px 0 0}
+.stat .num{font-family:var(--serif);font-size:clamp(40px,5vw,56px);line-height:1;margin:0 0 8px;letter-spacing:-.02em}
+.stat .lbl{color:var(--muted);font-size:15px;line-height:1.4;margin:0;max-width:24ch}
+@media (max-width:760px){.stats{grid-template-columns:1fr 1fr;gap:24px 16px}}
+.figures{padding:56px 0 48px}
+.figures + section{padding-top:56px}

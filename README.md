@@ -25,3 +25,16 @@ Static site: `index.html` and `assets/`. No build step.
 Visits are counted with GoatCounter, which uses no cookies, so no consent banner is needed.
 See the stats at https://arminmustafa.goatcounter.com (sign in with your GoatCounter account).
 The tracking line is the `goatcounter` script just before `</body>` in `index.html`.
+
+## Pages and how to update them
+
+The site has seven pages: `index.html` (home), `research.html`, `publications.html`, `impact.html`, `news.html`, `lab.html` and `contact.html`. It also has a `404.html` page for broken links. All of them share `assets/site.css` and `assets/site.js`.
+
+The pages are generated, and every list is written straight into the HTML so that all search engines and AI crawlers can read it. To change something:
+
+1. **Lists** (papers, projects, team, alumni, news, services, awards): edit `_build/content.json`.
+2. **Page text** (bio, sections, footer): edit `_build/template.html`.
+3. **Rebuild:** run `python3 _build/build.py` from the site folder. This rewrites all the pages and `sitemap.xml`.
+4. **Publish:** commit and push as usual.
+
+GitHub Pages does not publish the `_build` folder, because its name starts with an underscore.
