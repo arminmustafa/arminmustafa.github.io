@@ -6,11 +6,12 @@
   ["50+", "publications, including papers at CVPR, ICCV, NeurIPS and ICLR"]
  ],
  "PUBS": [
+  ["3D/4D", "3DV 2027", "DepSocial: Depth-Aware Nonverbal Interaction Detection", "M. Awan, A. Nadeem, A. Mustafa, S. S. Husain", ""],
   ["Video understanding", "EACL 2027", "PAL: Probing Audio Encoders via LLMs, Audio Information Transfer into LLMs", "T. Alex, W. Suharitdamrong, S. Atito, A. Mustafa, P. Jackson, I. Razzak, M. Awais", "https://arxiv.org/abs/2506.10423"],
+  ["Video understanding", "VISAPP 2027", "Catalogue Grounded Multimodal Attribution for Museum Video under Resource and Regulatory Constraints", "M. Nanang, A. Hilton, A. Mustafa", "https://arxiv.org/abs/2603.11147"],
   ["Applications", "arXiv 2026", "From Weapons to Events: Evaluating Evidential Support in Multimodal AI for Policing", "A. Mustafa, S. S. Husain", "https://arxiv.org/abs/2611.10245v1"],
   ["Narrative", "NeurIPS 2026", "Causal-VLM: Dense Causal Captioning in Videos", "A. Nadeem, M. Awan, M. Awais, R. Dawes, A. Hilton, A. Mustafa", "https://causalvlm.github.io", "https://github.com/causalvlm/CausalVLM", "https://huggingface.co/datasets/causalvlm/DCC"],
   ["Video understanding", "IJCV 2026", "An Effective-Efficient Approach for Dense Multi-Label Action Detection", "F. Sardari, A. Mustafa, P. Jackson, A. Hilton", ""],
-  ["Video understanding", "CVMP 2026", "Catalogue Grounded Multimodal Attribution for Museum Video under Resource and Regulatory Constraints", "M. Nanang, A. Hilton, A. Mustafa", "https://arxiv.org/abs/2603.11147"],
   ["Video understanding", "arXiv 2026", "HumanMoveVQA: Can Video MLLMs Reason about Human Movement in Videos?", "P. Gera, F. Sardari, A. Nadeem, V. Bono, P. Boulton, A. Hilton, A. Mustafa", "https://arxiv.org/abs/2606.27999"],
   ["Video understanding", "arXiv 2026", "Listen, Reason, and Segment: Aligning LALMs with Editorial Judgment for Media Chapterization", "T. Alex, W. Suharitdamrong, S. Atito, A. Mustafa, M. Awais, P. Jackson, J. Deng, I. Elezi", "https://arxiv.org/abs/2608.16539"],
   ["Video understanding", "arXiv 2026", "PAM-Mamba: Efficient Dense Action Detection using Mamba", "D. S. Rawat, F. Sardari, A. Mustafa", "https://arxiv.org/abs/2611.00423"],
@@ -93,6 +94,8 @@
   ["Violeta Menéndez González", "2025 · Translating Gaussian splats into tools for the creative industries"]
  ],
  "NEWS": [
+  ["Dec 2026", "SAIReco demos at CVMP for the third year running, showing automated audio description and scene understanding at BFI Southbank, London, on 8 December.", "https://www.cvmp-conference.org/2026/programme/"],
+  ["Dec 2026", "DepSocial: Depth-Aware Nonverbal Interaction Detection is accepted at 3DV 2027.", ""],
   ["Nov 2026", "AI Can is rated Excellent as a case study in the Government’s Digital Inclusion Fund evaluation.", "https://www.gov.uk/government/publications/digital-inclusion-innovation-fund-evaluation-report"],
   ["Nov 2026", "PAL: Probing Audio Encoders via LLMs is accepted at EACL 2027.", "https://arxiv.org/abs/2506.10423"],
   ["Nov 2026", "New preprint from the fellowship: From Weapons to Events: Evaluating Evidential Support in Multimodal AI for Policing.", "https://arxiv.org/abs/2611.10245v1"],
@@ -106,7 +109,7 @@
   ["2025", "NarrativeBridge and SSLAM are presented at ICLR 2025.", ""]
  ],
  "SERVICE": [
-  ["Editorial and boards", ["Associate Editor, IEEE Transactions on Circuits and Systems for Video Technology, 2026 to now", "Advisory Board, ACM SIGGRAPH CVMP, 2025"]],
+  ["Editorial, boards and examining", ["Associate Editor, IEEE Transactions on Circuits and Systems for Video Technology, 2026 to now", "Advisory Board, ACM SIGGRAPH CVMP, 2025", "External PhD examiner: Örebro University (Sweden), University of York, University College London, Newcastle University"]],
   ["Conference leadership", ["Programme Chair, CVMP 2024 and 2023", "Workshop Chair, BMVC 2024 and 2023; Programme and Workshop Chair, BMVC 2022", "Full Papers Chair, CVMP 2022; Short Papers and Demo Chair, CVMP 2021", "Area Chair, 3DV 2022 and 2020; Publications Chair, 3DV 2021"]],
   ["Workshops co-founded and organised", ["Video Understanding and its Applications, at BMVC 2024 and 2023", "DynaVis: Dynamic Scene Reconstruction, at CVPR 2023, 2021, 2020 and 2019", "BMVA technical meeting on Dynamic Scene Reconstruction, 2017"]],
   ["University", ["Principal Interdisciplinary AI Fellow, Surrey Institute for People-Centred AI, 2026 to now", "School Alumni Lead, Computer Science and Electronic Engineering, 2024 to 2026", "Early Career Representative, CVSSP, 2019 to 2021"]],
